@@ -1096,3 +1096,15 @@ a:hover { color: var(--gold); }
   padding-left: 1.25rem;
   border-left: 3px solid var(--gold);
 }
+
+/* Register table (Minnesota Conditions) */
+.content-page article { min-width: 0; }
+.register-wrap { overflow-x: auto; margin: 1.2rem 0 2rem; }
+.register-table { width: 100%; border-collapse: collapse; font-family: 'Source Sans 3', sans-serif; font-size: 0.88rem; min-width: 620px; }
+.register-table th { background: var(--green-deep); color: var(--cream); padding: 0.7rem 0.9rem; text-align: left; font-weight: 600; letter-spacing: 0.04em; }
+.register-table td { padding: 0.7rem 0.9rem; border-bottom: 1px solid var(--cream-border); color: var(--text-mid); line-height: 1.5; vertical-align: top; }
+.register-table td:first-child { font-weight: 600; color: var(--green-deep); width: 20%; }
+.register-table td:nth-child(3) { width: 24%; font-size: 0.82rem; }
+.register-table td:nth-child(4) { width: 14%; }
+.register-table tr:last-child td { border-bottom: none; }
+.register-table tr:nth-child(even) td { background: var(--cream-dark); }
